@@ -1,0 +1,14 @@
+{
+  "slug": "p-versus-np",
+  "title": "P versus NP",
+  "category": "Theoretical computer science",
+  "summary": "Every language whose membership can be verified by a deterministic Turing machine in polynomial time, given a polynomial-length certificate, can also be decided by a deterministic Turing machine in polynomial time, or this fails; that is, decide whether P = NP.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480",
+  "author": "Official",
+  "external_url": "https://pequalnp.com",
+  "program_url": "https://agi.alignment.id/p/p-versus-np/",
+  "join_url": "https://agi.alignment.id/p/p-versus-np/join.txt"
+}
